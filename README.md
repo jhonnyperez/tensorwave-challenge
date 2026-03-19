@@ -2,6 +2,8 @@
 
 A stock market dashboard built with Next.js for the TensorWave Software Engineering internship code challenge.
 
+![TensorMarket_Jhonatan_Perez](https://github.com/user-attachments/assets/6b790c5b-c937-40d7-85c8-07308ea96aea)
+
 ## Features
 
 - Displays 16 stocks on the homepage in a responsive card grid
