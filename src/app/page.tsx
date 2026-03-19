@@ -148,6 +148,10 @@ export default function HomePage() {
                   src={`https://img.logo.dev/${getLogoUrl(stock.symbol)}?token=${LOGODEV_API_KEY}`}
                   alt={`${getLogoUrl(stock.symbol)} logo`}
                   style={styles.logo}
+                  onError={(e) => {
+                    e.currentTarget.style.display = "none";
+                    (e.currentTarget.nextSibling).style.display = "flex";
+                  }}
                 />
                 <div style={{ ...styles.logoFallback, display: "none" }}>
                   {stock.symbol[0]}
@@ -305,6 +309,7 @@ const styles = {
     flexShrink: 0,
   },
   logoFallback: {
+    fontFamily: timothyGrotesk.style.fontFamily,
     width: "28px",
     height: "28px",
     borderRadius: "6px",
